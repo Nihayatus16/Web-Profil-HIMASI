@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="Tests\Feature\LoginTest" file="C:\xampp\htdocs\codeigniter4-framework-v4.7.3-0-gab9bf33\codeigniter4-framework-v4.7.3-0-gab9bf33\Himasi_9\tests\APP\Feature\LoginTest.php" tests="3" assertions="10" errors="0" failures="0" skipped="0" time="0.121101">
+    <testcase name="testHalamanLoginBisaDiakses" file="C:\xampp\htdocs\codeigniter4-framework-v4.7.3-0-gab9bf33\codeigniter4-framework-v4.7.3-0-gab9bf33\Himasi_9\tests\APP\Feature\LoginTest.php" line="13" class="Tests\Feature\LoginTest" classname="Tests.Feature.LoginTest" assertions="2" time="0.072512"/>
+    <testcase name="testLoginGagalUsernameTidakDitemukan" file="C:\xampp\htdocs\codeigniter4-framework-v4.7.3-0-gab9bf33\codeigniter4-framework-v4.7.3-0-gab9bf33\Himasi_9\tests\APP\Feature\LoginTest.php" line="22" class="Tests\Feature\LoginTest" classname="Tests.Feature.LoginTest" assertions="4" time="0.043459"/>
+    <testcase name="testLoginBerhasilDenganDataValid" file="C:\xampp\htdocs\codeigniter4-framework-v4.7.3-0-gab9bf33\codeigniter4-framework-v4.7.3-0-gab9bf33\Himasi_9\tests\APP\Feature\LoginTest.php" line="35" class="Tests\Feature\LoginTest" classname="Tests.Feature.LoginTest" assertions="4" time="0.005130"/>
+  </testsuite>
+</testsuites>

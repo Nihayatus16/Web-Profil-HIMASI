@@ -1,0 +1,210 @@
+CRITICAL - 2026-05-31 13:56:07 --> ErrorException: Undefined variable $title
+[Method: GET, Route: profil]
+in APPPATH\Views\profil.php on line 5.
+ 1 APPPATH\Views\profil.php(5): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $title', 'C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\app\\Views\\profil.php', 5)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\app\\Views\\profil.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1254): CodeIgniter\View\View->render('profil', [], true)
+ 5 APPPATH\Controllers\Home.php(16): view('profil')
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Home->profil()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\public\\index.php')
+CRITICAL - 2026-05-31 13:59:33 --> ErrorException: Undefined variable $title
+[Method: GET, Route: profil]
+in APPPATH\Views\profil.php on line 5.
+ 1 APPPATH\Views\profil.php(5): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $title', 'C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\app\\Views\\profil.php', 5)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\app\\Views\\profil.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1254): CodeIgniter\View\View->render('profil', [], true)
+ 5 APPPATH\Controllers\Home.php(16): view('profil')
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Home->profil()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\public\\index.php')
+CRITICAL - 2026-05-31 13:59:34 --> ErrorException: Undefined variable $title
+[Method: GET, Route: profil]
+in APPPATH\Views\profil.php on line 5.
+ 1 APPPATH\Views\profil.php(5): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $title', 'C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\app\\Views\\profil.php', 5)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\app\\Views\\profil.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1254): CodeIgniter\View\View->render('profil', [], true)
+ 5 APPPATH\Controllers\Home.php(16): view('profil')
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Home->profil()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\public\\index.php')
+CRITICAL - 2026-05-31 14:01:30 --> ErrorException: Undefined variable $title
+[Method: GET, Route: profil]
+in APPPATH\Views\profil.php on line 5.
+ 1 APPPATH\Views\profil.php(5): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $title', 'C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\app\\Views\\profil.php', 5)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\app\\Views\\profil.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1254): CodeIgniter\View\View->render('profil', [], true)
+ 5 APPPATH\Controllers\Home.php(16): view('profil')
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Home->profil()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\public\\index.php')
+CRITICAL - 2026-05-31 14:04:09 --> ErrorException: Undefined variable $title
+[Method: GET, Route: profil]
+in APPPATH\Views\profil.php on line 5.
+ 1 APPPATH\Views\profil.php(5): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $title', 'C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\app\\Views\\profil.php', 5)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\app\\Views\\profil.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1254): CodeIgniter\View\View->render('profil', [], true)
+ 5 APPPATH\Controllers\Home.php(16): view('profil')
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Home->profil()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\public\\index.php')
+CRITICAL - 2026-05-31 14:04:10 --> ErrorException: Undefined variable $title
+[Method: GET, Route: profil]
+in APPPATH\Views\profil.php on line 5.
+ 1 APPPATH\Views\profil.php(5): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $title', 'C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\app\\Views\\profil.php', 5)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\app\\Views\\profil.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1254): CodeIgniter\View\View->render('profil', [], true)
+ 5 APPPATH\Controllers\Home.php(16): view('profil')
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Home->profil()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\public\\index.php')
+CRITICAL - 2026-05-31 14:04:11 --> ErrorException: Undefined variable $title
+[Method: GET, Route: profil]
+in APPPATH\Views\profil.php on line 5.
+ 1 APPPATH\Views\profil.php(5): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $title', 'C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\app\\Views\\profil.php', 5)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\app\\Views\\profil.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1254): CodeIgniter\View\View->render('profil', [], true)
+ 5 APPPATH\Controllers\Home.php(16): view('profil')
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Home->profil()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\public\\index.php')
+CRITICAL - 2026-05-31 14:04:13 --> ErrorException: Undefined variable $title
+[Method: GET, Route: profil]
+in APPPATH\Views\profil.php on line 5.
+ 1 APPPATH\Views\profil.php(5): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $title', 'C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\app\\Views\\profil.php', 5)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\app\\Views\\profil.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1254): CodeIgniter\View\View->render('profil', [], true)
+ 5 APPPATH\Controllers\Home.php(16): view('profil')
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Home->profil()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\public\\index.php')
+CRITICAL - 2026-05-31 14:08:25 --> ErrorException: Undefined variable $title
+[Method: GET, Route: profil]
+in APPPATH\Views\profil.php on line 5.
+ 1 APPPATH\Views\profil.php(5): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $title', 'C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\app\\Views\\profil.php', 5)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\app\\Views\\profil.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1254): CodeIgniter\View\View->render('profil', [], true)
+ 5 APPPATH\Controllers\Home.php(16): view('profil')
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Home->profil()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\public\\index.php')
+CRITICAL - 2026-05-31 14:08:26 --> ErrorException: Undefined variable $title
+[Method: GET, Route: profil]
+in APPPATH\Views\profil.php on line 5.
+ 1 APPPATH\Views\profil.php(5): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $title', 'C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\app\\Views\\profil.php', 5)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\app\\Views\\profil.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1254): CodeIgniter\View\View->render('profil', [], true)
+ 5 APPPATH\Controllers\Home.php(16): view('profil')
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Home->profil()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\public\\index.php')
+CRITICAL - 2026-05-31 14:08:27 --> ErrorException: Undefined variable $title
+[Method: GET, Route: profil]
+in APPPATH\Views\profil.php on line 5.
+ 1 APPPATH\Views\profil.php(5): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $title', 'C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\app\\Views\\profil.php', 5)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\app\\Views\\profil.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1254): CodeIgniter\View\View->render('profil', [], true)
+ 5 APPPATH\Controllers\Home.php(16): view('profil')
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Home->profil()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\public\\index.php')
+CRITICAL - 2026-05-31 14:12:24 --> ErrorException: Undefined variable $title
+[Method: GET, Route: profil]
+in APPPATH\Views\profil.php on line 5.
+ 1 APPPATH\Views\profil.php(5): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $title', 'C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\app\\Views\\profil.php', 5)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\app\\Views\\profil.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1254): CodeIgniter\View\View->render('profil', [], true)
+ 5 APPPATH\Controllers\Home.php(16): view('profil')
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Home->profil()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\public\\index.php')
+CRITICAL - 2026-05-31 14:32:26 --> ErrorException: Undefined variable $title
+[Method: GET, Route: profil]
+in APPPATH\Views\profil.php on line 5.
+ 1 APPPATH\Views\profil.php(5): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $title', 'C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\app\\Views\\profil.php', 5)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\app\\Views\\profil.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1254): CodeIgniter\View\View->render('profil', [], true)
+ 5 APPPATH\Controllers\Home.php(16): view('profil')
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Home->profil()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\public\\index.php')
+CRITICAL - 2026-05-31 14:32:27 --> ErrorException: Undefined variable $title
+[Method: GET, Route: profil]
+in APPPATH\Views\profil.php on line 5.
+ 1 APPPATH\Views\profil.php(5): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $title', 'C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\app\\Views\\profil.php', 5)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\app\\Views\\profil.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1254): CodeIgniter\View\View->render('profil', [], true)
+ 5 APPPATH\Controllers\Home.php(16): view('profil')
+ 6 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Home->profil()
+ 7 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\public\\index.php')

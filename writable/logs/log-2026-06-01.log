@@ -1,0 +1,39 @@
+CRITICAL - 2026-06-01 08:48:07 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "kegiatan.php"
+[Method: GET, Route: kegiatan]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('kegiatan.php')
+ 2 SYSTEMPATH\Common.php(1254): CodeIgniter\View\View->render('kegiatan', [], true)
+ 3 APPPATH\Controllers\Home.php(22): view('kegiatan')
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Home->kegiatan()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\public\\index.php')
+CRITICAL - 2026-06-01 08:52:07 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "download.php"
+[Method: GET, Route: download]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('download.php')
+ 2 SYSTEMPATH\Common.php(1254): CodeIgniter\View\View->render('download', [], true)
+ 3 APPPATH\Controllers\Home.php(28): view('download')
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Home->download()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\public\\index.php')
+CRITICAL - 2026-06-01 08:54:09 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "aspirasi.php"
+[Method: GET, Route: aspirasi]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(228): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('aspirasi.php')
+ 2 SYSTEMPATH\Common.php(1254): CodeIgniter\View\View->render('aspirasi', [], true)
+ 3 APPPATH\Controllers\Home.php(34): view('aspirasi')
+ 4 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Home->aspirasi()
+ 5 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\codeigniter4-framework-v4.7.3-0-gab9bf33\\Himasi_9\\public\\index.php')
